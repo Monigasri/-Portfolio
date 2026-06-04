@@ -23,6 +23,13 @@ export default function Portfolio() {
 
   const projects = [
     {
+  icon: '🎓',
+  category: 'Full Stack',
+  title: 'AlumConnect Portal',
+  description: 'A student-alumni appointment portal that enables students to connect with alumni, schedule appointments, and seek career guidance through a role-based management system.',
+  tags: ['React', 'Node.js', 'Express.js', 'MongoDB']
+},
+    {
   icon: '🌱',
   category: 'Web App',
   title: 'Carbon Footprint Calculator',
@@ -32,19 +39,20 @@ export default function Portfolio() {
   
   
   
-  {
-    icon: '👗',
-    category: 'AI Project',
-    title: 'StyleBot',
-    description: 'AI-driven chatbot that provides personalized fashion tips and outfit suggestions.',
-    tags: ['React', 'Node.js', 'OpenAI API', 'TailwindCSS']
-  },
+ 
   {
     icon: '🌍',
     category: 'Full Stack',
     title: 'AI Trip Planner',
     description: 'Generates personalized travel itineraries with places to visit, stay, and eat, based on duration and city.',
     tags: ['React', 'Node.js', 'Express', 'MongoDB', 'OpenAI API']
+  },
+   {
+    icon: '👗',
+    category: 'AI Project',
+    title: 'StyleBot',
+    description: 'AI-driven chatbot that provides personalized fashion tips and outfit suggestions.',
+    tags: ['React', 'Node.js', 'OpenAI API', 'TailwindCSS']
   },
   // {
   //   icon: '🔢',
@@ -53,13 +61,13 @@ export default function Portfolio() {
   //   description: 'Fun browser-based game where users guess a randomly generated number with hints.',
   //   tags: ['HTML', 'CSS', 'JavaScript']
   // },
-  {
-    icon: '❓',
-    category: 'Web App',
-    title: 'TryQuizz',
-    description: 'Interactive quiz application with customizable questions, scoring system, and instant feedback for learners.',
-    tags: ['React', 'Node.js', 'MongoDB']
-  },
+  // {
+  //   icon: '❓',
+  //   category: 'Web App',
+  //   title: 'TryQuizz',
+  //   description: 'Interactive quiz application with customizable questions, scoring system, and instant feedback for learners.',
+  //   tags: ['React', 'Node.js', 'MongoDB']
+  // },
   {
    icon: '🔳',
     category: 'Web App',
@@ -564,11 +572,13 @@ export default function Portfolio() {
     }}
     onClick={() => {
       const liveLinks = [
+        "https://alumini-student-frontend.onrender.com/",
+        
         "https://carbon-score-analyzer.vercel.app/",
-      
+        "https://aitravelplanner-nine.vercel.app/",
         "https://monigasri.github.io/stylebot/",
-        "https://monigasri.github.io/travel/",
-          "https://monigasri.github.io/TryQuizz/",
+        
+          // "https://monigasri.github.io/TryQuizz/",
         "https://monigasri.github.io/QR-CODE-GENERATOR/",
         "https://monigasri.github.io/thought/",
       ];
