@@ -278,7 +278,8 @@ export default function Portfolio() {
                 <button
                   onClick={() => {
                   // Force download by creating a temporary link to the direct download URL
-                  const downloadUrl = 'https://drive.google.com/uc?export=download&id=1VYG_Z_acuGobAnQCQP2IS3Ze3cGKy1iG';
+                  // const downloadUrl = 'https://drive.google.com/uc?export=download&id=1VYG_Z_acuGobAnQCQP2IS3Ze3cGKy1iG';
+                  const downloadUrl = 'https://drive.google.com/uc?export=download&id=15f_KKXVACCSE51skUZKutszdK4RrqLZo';
                   const a = document.createElement('a');
                   a.href = downloadUrl;
                   a.download = 'Monigasri_CV.pdf';
