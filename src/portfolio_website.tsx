@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Mail, Phone, MapPin, Github, Linkedin, Code, Users, Award, BookOpen, ChevronDown } from 'lucide-react';
+import { Mail, Phone, MapPin, Github, Linkedin, Code, Award, BookOpen, ChevronDown } from 'lucide-react';
 
 export default function Portfolio() {
   const [activeSection, setActiveSection] = useState('home');
