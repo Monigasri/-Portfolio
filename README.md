@@ -1,46 +1,96 @@
-# Getting Started with Create React App
+# 🌐 Monigasri Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern and responsive personal portfolio website built to showcase my projects, technical skills, certifications, and professional journey as a Full Stack Developer.
 
-## Available Scripts
+## 🚀 Live Demo
 
-In the project directory, you can run:
+🔗 Portfolio Website: https://portfolio-official-41p6.vercel.app/
 
-### `npm start`
+## 👩‍💻 About Me
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+I am Monigasri Muthukrishnan, a Computer Science and Engineering student passionate about Full Stack Development, UI/UX Design, and building impactful software solutions. This portfolio highlights my projects, achievements, certifications, and technical expertise.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## ✨ Features
 
-### `npm test`
+* Responsive modern UI
+* Smooth scrolling navigation
+* Project showcase with GitHub and live demo links
+* Technical skills section
+* Certifications and achievements
+* Resume download option
+* Contact section
+* Mobile-friendly design
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠️ Tech Stack
 
-### `npm run build`
+### Frontend
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* React.js
+* TypeScript
+* JavaScript
+* HTML5
+* CSS3
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Backend
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* Node.js
+* Express.js
 
-### `npm run eject`
+### Database
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+* MongoDB
+* MySQL
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Tools
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+* Git
+* GitHub
+* VS Code
+* Figma
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## 📂 Featured Projects
 
-## Learn More
+### 🎓 AlumConnect Portal
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+A student-alumni appointment portal that enables students to connect with alumni, schedule appointments, and seek career guidance through a role-based management system.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+**Tech Stack:** React, Node.js, Express.js, MongoDB
+
+### 🌍 AI Trip Planner
+
+An intelligent travel planning application that generates personalized itineraries, recommended attractions, accommodations, and dining options based on user preferences.
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB, OpenAI API
+
+### 🌱 Carbon Footprint Calculator
+
+A web application that calculates an individual's carbon footprint based on daily activities and provides recommendations to reduce environmental impact.
+
+**Tech Stack:** React, JavaScript, CSS
+
+### 👗 StyleBot
+
+An AI-powered fashion assistant that provides personalized outfit recommendations, styling suggestions, and fashion guidance.
+
+**Tech Stack:** React, Node.js, OpenAI API
+
+## 📜 Certifications
+
+* Prompt Design in Vertex AI – Google Cloud
+* Introduction to Node.js – The Linux Foundation
+* The Joy of Computing Using Python – NPTEL
+* Climate Data Analysis with Python
+* MongoDB Atlas Fundamentals
+* Web Development Certification
+
+## 📬 Contact
+
+📧 Email: [monigasri07@gmail.com](mailto:monigasri07@gmail.com)
+
+💼 LinkedIn: https://www.linkedin.com/in/monigasri-m-9281a12b0
+
+🐙 GitHub: https://github.com/Monigasri
+
+## ⭐ Support
+
+If you like this project, consider giving it a star on GitHub and feel free to connect with me for collaborations and opportunities.
